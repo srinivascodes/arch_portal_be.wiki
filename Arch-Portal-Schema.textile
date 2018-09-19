@@ -1,1 +1,1 @@
-Welcome to the arch_portal_be wiki!
+Schema of the architect portal!https://github.com/srinivascodes/arch_portal_be/blob/master/images/arch_portal_schema.jpg(arch_portal_schema)!
